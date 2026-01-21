@@ -5,5 +5,5 @@
 управлять температурой посредством ПИД‑регулятора и гистерезиса;
 обрабатывать данные с датчиков.
 
-Короткие видео как использовать (сохраните на компьютер) ![alt](https://github.com/XPavel22/espMini_wroom_tg/blob/main/ESP_Control.mp4)
+Короткие видео как использовать (сохраните на компьютер) https://github.com/XPavel22/espMini_wroom_tg/blob/main/ESP_Control.mp4
 
